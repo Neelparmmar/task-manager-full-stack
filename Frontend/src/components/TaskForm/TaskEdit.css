@@ -1,0 +1,9 @@
+.edit-title {
+  margin-bottom: 1rem;
+}
+.edit-btn {
+  width: 20%;
+  border-radius: 5px;
+  padding: 5px 15px;
+  cursor: pointer;
+}

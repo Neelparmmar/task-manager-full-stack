@@ -1,0 +1,60 @@
+###############################
+# Backend Ignored Files
+###############################
+
+Backend/node_modules/
+Backend/uploads/
+Backend/.env
+Backend/.DS_Store
+Backend/logs/
+Backend/*.log
+Backend/temp/
+Backend/.cache/
+
+###############################
+# Frontend Ignored Files
+###############################
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.DS_Store
+Frontend/.env
+Frontend/.cache/
+Frontend/*.log
+
+###############################
+# OS & Editor Files
+###############################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+*.code-workspace
+
+###############################
+# Logs
+###############################
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+###############################
+# Environment Files
+###############################
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+###############################
+# Build Outputs
+###############################
+dist/
+build/
